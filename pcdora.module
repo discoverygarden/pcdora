@@ -21,3 +21,15 @@ function pcdora_preprocess_node__islandora_object(&$variables) {
 function pcdora_preprocess_islandora_file_video(array &$variables): void {
   $variables['attributes']['controlsList'] = 'nodownload';
 }
+
+/**
+ * Implements hook_preprocess_HOOK() for views_view.
+ *
+ * Adds the collection grid card styles to the collection grid display only.
+ */
+function pcdora_preprocess_views_view(array &$variables): void {
+  $view = $variables['view'];
+  if ($view->id() === 'solr_search_content' && $view->current_display === 'block_3') {
+    $variables['#attached']['library'][] = 'pcdora/collection_grid';
+  }
+}

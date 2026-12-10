@@ -1,3 +1,7 @@
 pcdoravideo:
   js:
     js/pcdora_video.js: {}
+collection_grid:
+  css:
+    theme:
+      css/pcdora_collection_grid.css: {}
