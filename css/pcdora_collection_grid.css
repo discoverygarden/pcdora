@@ -8,18 +8,18 @@
  * weight.
  */
 
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-description {
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description {
   margin-top: 7px;
 }
 
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-date-created,
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-date-created *,
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-description,
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-description * {
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created *,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description * {
   font-weight: 400;
 }
 
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-date-created,
-.block-views-blocksolr-search-content-block-3 .solr-search-row-content .views-row .views-field.views-field-field-date-created * {
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created * {
   font-style: italic;
 }
