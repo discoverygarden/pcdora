@@ -29,7 +29,7 @@ function pcdora_preprocess_islandora_file_video(array &$variables): void {
  */
 function pcdora_preprocess_views_view(array &$variables): void {
   $view = $variables['view'];
-  if ($view->id() === 'solr_search_content' && $view->current_display === 'block_3') {
+  if ($view->id() === 'solr_search_content') {
     $variables['#attached']['library'][] = 'pcdora/collection_grid';
   }
 }
