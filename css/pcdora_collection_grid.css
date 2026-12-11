@@ -1,0 +1,25 @@
+/**
+ * @file
+ * Collection grid (solr_search_content block_3) card styles.
+ *
+ * Sets Date Created and Description apart from the title: normal weight,
+ * Date Created in italics, and a small gap above Description. The selectors
+ * out-rank dgi_i8_base's grid field styling, which makes every field 600
+ * weight.
+ */
+
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description {
+  margin-top: 7px;
+}
+
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created *,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-description * {
+  font-weight: 400;
+}
+
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created,
+.solr-search-content--grid .grid-fields-wrapper .views-field.views-field-field-date-created * {
+  font-style: italic;
+}
